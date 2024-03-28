@@ -164,7 +164,7 @@ export default function Editor({ user, products, subscription, entitlements }: P
                     return(
                       <div className=''>
                         {/* {feature?.lookup_key} */}
-                        {feature?.lookup_key == "premium" && 
+                        {feature?.lookup_key.includes('premium') && 
                             (
                                 <div className='mb-5 pointer-events-auto flex items-center justify-between gap-x-6 bg-green-900 px-6 py-2.5 sm:rounded-xl sm:py-3 sm:pl-4 sm:pr-3.5'>
                                     <span className='block w-full border-0 text-lg font-medium placeholder:text-gray-600 focus:ring-0 text-gray-200'>
